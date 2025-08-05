@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 35 25% 97%;
+    --foreground: 35 8% 15%;
+
+    --card: 35 15% 99%;
+    --card-foreground: 35 8% 15%;
+
+    --popover: 35 15% 99%;
+    --popover-foreground: 35 8% 15%;
+
+    --primary: 25 85% 65%;
+    --primary-foreground: 35 15% 99%;
+
+    --secondary: 35 12% 92%;
+    --secondary-foreground: 35 8% 15%;
+
+    --muted: 35 12% 92%;
+    --muted-foreground: 35 5% 45%;
+
+    --accent: 15 85% 75%;
+    --accent-foreground: 35 8% 15%;
+
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 35 15% 99%;
+
+    --border: 35 20% 90%;
+    --input: 35 20% 90%;
+    --ring: 25 85% 65%;
+
+    /* Cute Off-White Theme */
+    --confession-primary: 25 85% 65%;
+    --confession-secondary: 15 85% 75%;
+    --confession-accent: 35 85% 70%;
+    --confession-background: 35 25% 97%;
+    --confession-card: 35 15% 99%;
+    --confession-card-hover: 35 20% 96%;
+    --confession-border: 35 20% 90%;
+    --confession-text: 35 8% 15%;
+    --confession-text-muted: 35 5% 45%;
+    --confession-gradient: linear-gradient(135deg, hsl(25, 85%, 75%), hsl(15, 85%, 80%));
+    --confession-gradient-accent: linear-gradient(135deg, hsl(25, 85%, 65%), hsl(15, 85%, 70%));
+    
+    /* Cute Reaction Colors */
+    --reaction-heart: 350 85% 70%;
+    --reaction-laugh: 45 100% 65%;
+    --reaction-cry: 210 85% 70%;
+    --reaction-eyes: 280 85% 75%;
+    --reaction-fire: 15 100% 60%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 35 15% 8%;
+    --foreground: 35 15% 92%;
+
+    --card: 35 12% 12%;
+    --card-foreground: 35 15% 92%;
+
+    --popover: 35 12% 12%;
+    --popover-foreground: 35 15% 92%;
+
+    --primary: 25 85% 65%;
+    --primary-foreground: 35 15% 8%;
+
+    --secondary: 35 8% 20%;
+    --secondary-foreground: 35 15% 92%;
+
+    --muted: 35 8% 20%;
+    --muted-foreground: 35 8% 65%;
+
+    --accent: 15 85% 75%;
+    --accent-foreground: 35 15% 8%;
+
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 35 15% 92%;
+
+    --border: 35 8% 20%;
+    --input: 35 8% 20%;
+    --ring: 25 85% 65%;
+
+    /* Dark Mode Cute Theme */
+    --confession-primary: 25 85% 70%;
+    --confession-secondary: 15 85% 80%;
+    --confession-accent: 35 85% 75%;
+    --confession-background: 35 15% 8%;
+    --confession-card: 35 12% 12%;
+    --confession-card-hover: 35 10% 16%;
+    --confession-border: 35 8% 20%;
+    --confession-text: 35 15% 92%;
+    --confession-text-muted: 35 8% 65%;
+    --confession-gradient: linear-gradient(135deg, hsl(25, 85%, 70%), hsl(15, 85%, 75%));
+    --confession-gradient-accent: linear-gradient(135deg, hsl(25, 85%, 60%), hsl(15, 85%, 65%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
